@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElectrOmar - Buy Electronics</title>
+  <meta name="description" content="Shop top-quality laptops, smartphones, headphones, and more at unbeatable prices at ElectrOmar.">
+  <link rel="icon" href="favicon.ico">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+    }
+    .product-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    }
+    /* Slider Styles */
+    .slider-container {
+      position: relative;
+      overflow: hidden;
+    }
+    .slider {
+      display: flex;
+      transition: transform 0.5s ease;
+    }
+    .slide {
+      flex: 0 0 100%;
+      text-align: center;
+    }
+    .slider-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      padding: 10px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .prev {
+      left: 10px;
+    }
+    .next {
+      right: 10px;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100">
+  <!-- Header -->
+  <header class="bg-blue-600 text-white py-4 shadow-md">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold">ElectrOmar</h1>
+      <nav>
+        <ul class="flex space-x-6">
+          <li><a href="#" class="hover:text-gray-200">Home</a></li>
+          <li><a href="#products" class="hover:text-gray-200">Products</a></li>
+          <li><a href="#" class="hover:text-gray-200">Cart</a></li>
+          <li><a href="#" class="hover:text-gray-200">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-blue-500 text-white py-20 text-center">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-4">Discover the Latest Electronics</h2>
+      <p class="text-lg mb-6">Top deals on laptops, smartphones, headphones, and more!</p>
+      <a href="#products" class="bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-500">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Category Slider Section -->
+  <section class="py-12 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8">Shop by Category</h2>
+      <div class="slider-container">
+        <div class="slider" id="category-slider">
+          <!-- Slide 1 -->
+          <div class="slide">
+            <img src="https://m.media-amazon.com/images/I/61I0vQKaW4L._AC_SX679_.jpg" alt="Laptops" class="w-1/2 mx-auto h-64 object-contain">
+            <h3 class="text-2xl font-semibold mt-4">Laptops</h3>
+            <p class="text-gray-600">High-performance laptops for work and play.</p>
+          </div>
+          <!-- Slide 2 -->
+          <div class="slide">
+            <img src="https://pre-life.upgrade.me/images/thumbs/000/0008012_iphone-x-256-gb-silver-platinum-grade_600.webp" alt="Smartphones" class="w-1/2 mx-auto h-64 object-contain">
+            <h3 class="text-2xl font-semibold mt-4">Smartphones</h3>
+            <p class="text-gray-600">Latest smartphones with cutting-edge technology.</p>
+          </div>
+          <!-- Slide 3 -->
+          <div class="slide">
+            <img src="https://audioteceg.com/cdn/shop/files/119272_original_local_1200x1050_v3_converted_800x700.webp?v=1722016229" alt="Headphones" class="w-1/2 mx-auto h-64 object-contain">
+            <h3 class="text-2xl font-semibold mt-4">Headphones</h3>
+            <p class="text-gray-600">Immersive audio with noise-canceling features.</p>
+          </div>
+          <!-- Slide 4 -->
+          <div class="slide">
+            <img src="https://m.media-amazon.com/images/I/71FtRJsfHAL._AC_SY625_.jpg" alt="Smartwatches" class="w-1/2 mx-auto h-64 object-contain">
+            <h3 class="text-2xl font-semibold mt-4">Smartwatches</h3>
+            <p class="text-gray-600">Stay connected and track your fitness.</p>
+          </div>
+        </div>
+        <div class="slider-nav prev" onclick="moveSlide(-1)">❮</div>
+        <div class="slider-nav next" onclick="moveSlide(1)">❯</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Our Products</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Product 1 -->
+        <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="https://m.media-amazon.com/images/I/61I0vQKaW4L._AC_SX679_.jpg" alt="UltraBook Pro Laptop" class="w-full h-48 object-contain">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2">UltraBook Pro</h3>
+            <p class="text-gray-600 mb-4">13.3" Display, 16GB RAM, 512GB SSD</p>
+            <p class="text-lg font-bold text-blue-600">$999.99</p>
+            <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="https://pre-life.upgrade.me/images/thumbs/000/0008012_iphone-x-256-gb-silver-platinum-grade_600.webp" alt="SmartPhone X" class="w-full h-48 object-contain">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2">SmartPhone X</h3>
+            <p class="text-gray-600 mb-4">6.5" AMOLED Display, 128GB Storage</p>
+            <p class="text-lg font-bold text-blue-600">$699.99</p>
+            <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="https://audioteceg.com/cdn/shop/files/119272_original_local_1200x1050_v3_converted_800x700.webp?v=1722016229" alt="Noise-Canceling Headphones" class="w-full h-48 object-contain">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2">Noise-Canceling Headphones</h3>
+            <p class="text-gray-600 mb-4">Wireless, 30-Hour Battery Life</p>
+            <p class="text-lg font-bold text-blue-600">$199.99</p>
+            <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="https://m.media-amazon.com/images/I/71FtRJsfHAL._AC_SY625_.jpg" alt="SmartWatch 3" class="w-full h-48 object-contain">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2">SmartWatch 3</h3>
+            <p class="text-gray-600 mb-4">Fitness Tracking, Heart Rate Monitor</p>
+            <p class="text-lg font-bold text-blue-600">$149.99</p>
+            <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="https://m.media-amazon.com/images/I/610+KllX3dL._AC_SY300_SX300_.jpg" alt="G-Tab PAD10 Pro Tablet" class="w-full h-48 object-contain">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2">G-Tab PAD10 Pro Tablet</h3>
+            <p class="text-gray-600 mb-4">10.1" Display, 4GB RAM, Android OS</p>
+            <p class="text-lg font-bold text-blue-600">$199.99</p>
+            <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="https://m.media-amazon.com/images/I/71cglgizs6L._AC_SX679_.jpg" alt="TK63 Bluetooth Keyboard" class="w-full h-48 object-contain">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2">TK63 Bluetooth Keyboard</h3>
+            <p class="text-gray-600 mb-4">Wireless Mechanical Keyboard, RGB Lighting</p>
+            <p class="text-lg font-bold text-blue-600">$99.99</p>
+            <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="https://m.media-amazon.com/images/I/61DRpllk59L._AC_SY450_.jpg" alt="M28 TWS Wireless Earphones" class="w-full h-48 object-contain">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold mb-2">M28 TWS Earphones</h3>
+            <p class="text-gray-600 mb-4">Bluetooth 5.0, Charging Case Included</p>
+            <p class="text-lg font-bold text-blue-600">$49.99</p>
+            <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Add to Cart</button>
+          </div>
+        </div>
+         <!-- Product 8 -->
+         <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+            <img src="https://m.media-amazon.com/images/I/51LqthmgJoL._AC_SY450_.jpg" alt="iPhone 16 Pro Max (256GB)" class="w-full h-48 object-contain">
+            <div class="p-4">
+              <h3 class="text-xl font-semibold mb-2">iPhone 16 Pro Max (256GB)</h3>
+              <p class="text-gray-600 mb-4">Bluetooth 5.0, Charging Case Included</p>
+              <p class="text-lg font-bold text-blue-600">$699.99</p>
+              <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Add to Cart</button>
+            </div>
+          </div>
+
+      </div>
+    </div>
+  </section>
+  <section id="comparison" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8">Laptop Comparison</h2>
+      <div class="overflow-x-auto bg-white rounded-lg shadow-lg">
+        <table class="w-full table-auto">
+          <thead>
+            <tr class="bg-blue-600 text-white">
+              <th class="py-4 px-6 text-lg">Feature</th>
+              <th class="py-4 px-6 text-lg">HP Spectre x360</th>
+              <th class="py-4 px-6 text-lg">Dell XPS 13</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Row 1: Images -->
+            <tr class="hover:bg-gray-100">
+              <td class="py-4 px-6 text-gray-700">Image</td>
+              <td class="py-4 px-6">
+                <img src="https://m.media-amazon.com/images/I/71AgpORJXXL._AC_SX569_.jpg" alt="HP Spectre x360" class="w-48 h-32 object-contain mx-auto">
+              </td>
+              <td class="py-4 px-6">
+                <img src="https://m.media-amazon.com/images/I/61Puy1XJ7uL._AC_SL1500_.jpg" alt="Dell XPS 13" class="w-48 h-32 object-contain mx-auto">
+              </td>
+            </tr>
+            <!-- Row 2: Processor -->
+            <tr class="hover:bg-gray-100">
+              <td class="py-4 px-6 text-gray-700">Processor</td>
+              <td class="py-4 px-6 text-gray-600">Intel Core i7-1165G7, 4.7 GHz</td>
+              <td class="py-4 px-6 text-gray-600">Intel Core i7-1185G7, 4.8 GHz</td>
+            </tr>
+            <!-- Row 3: RAM -->
+            <tr class="hover:bg-gray-100">
+              <td class="py-4 px-6 text-gray-700">RAM</td>
+              <td class="py-4 px-6 text-gray-600">16GB LPDDR4X</td>
+              <td class="py-4 px-6 text-gray-600">16GB LPDDR4X</td>
+            </tr>
+            <!-- Row 4: Display -->
+            <tr class="hover:bg-gray-100">
+              <td class="py-4 px-6 text-gray-700">Display</td>
+              <td class="py-4 px-6 text-gray-600">13.3" OLED 4K, 100% sRGB</td>
+              <td class="py-4 px-6 text-gray-600">13.4" FHD+ InfinityEdge Display</td>
+            </tr>
+            <!-- Row 5: Battery Life -->
+            <tr class="hover:bg-gray-100">
+              <td class="py-4 px-6 text-gray-700">Battery Life</td>
+              <td class="py-4 px-6 text-gray-600">Up to 12 hours</td>
+              <td class="py-4 px-6 text-gray-600">Up to 14 hours</td>
+            </tr>
+            <!-- Row 6: Storage -->
+            <tr class="hover:bg-gray-100">
+              <td class="py-4 px-6 text-gray-700">Storage</td>
+              <td class="py-4 px-6 text-gray-600">512GB SSD</td>
+              <td class="py-4 px-6 text-gray-600">512GB SSD</td>
+            </tr>
+            <!-- Row 7: Price -->
+            <tr class="hover:bg-gray-100">
+              <td class="py-4 px-6 text-gray-700">Price</td>
+              <td class="py-4 px-6 text-gray-600">$1,499.99</td>
+              <td class="py-4 px-6 text-gray-600">$1,299.99</td>
+            </tr>
+            <!-- Row 8: Special Feature -->
+            <tr class="hover:bg-gray-100">
+              <td class="py-4 px-6 text-gray-700">Special Feature</td>
+              <td class="py-4 px-6 text-gray-600">Convertible 2-in-1, Touchscreen</td>
+              <td class="py-4 px-6 text-gray-600">Ultra-thin, Lightweight</td>
+            </tr>
+            <!-- Row 9: User Ratings -->
+            <tr class="hover:bg-gray-100">
+              <td class="py-4 px-6 text-gray-700">User Ratings</td>
+              <td class="py-4 px-6 text-gray-600">4.7/5</td>
+              <td class="py-4 px-6 text-gray-600">4.8/5</td>
+            </tr>
+       <!-- Row 10: Buy Now -->
+       <tr class="hover:bg-gray-100">
+        <td class="py-4 px-6 text-gray-700">Buy Now</td>
+        <td class="py-4 px-6">
+          <a href="https://www.hp.com/shop" target="_blank" class="inline-block bg-yellow-500 text-black py-2 px-6 rounded hover:bg-yellow-600">Buy on HP</a>
+        </td>
+        <td class="py-4 px-6">
+          <a href="https://www.dell.com/en-us/shop" target="_blank" class="inline-block bg-yellow-500 text-black py-2 px-6 rounded hover:bg-yellow-600">Buy on Dell</a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+</div>
+</section>
+<p class="text-lg text-gray-700">
+  Here is the link: 
+  <a href="https://www.amazon.com" target="_blank" class="text-blue-600 underline hover:text-blue-800">Click here to visit Amazon</a>
+</p>
+
+
+  
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8">
+    <div class="container mx-auto px-4 text-center">
+      <p class="mb-4">© 2025 ElectrOmar. All rights reserved.</p>
+      <p class="mb-4">By Omar Alawady</p>
+      <ul class="flex justify-center space-x-6">
+        <li><a href="#" class="hover:text-gray-300">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-gray-300">Terms of Service</a></li>
+        <li><a href="#" class="hover:text-gray-300">Contact Us</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
